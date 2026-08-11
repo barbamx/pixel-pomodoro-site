@@ -1,0 +1,323 @@
+/* Pixel Pomodoro — shared styles.
+   Colours are the app's own palette: Sweetie 16, plus two reds for the tomato. */
+
+:root {
+  --ink: #1a1c2c;
+  --navy: #29366f;
+  --charcoal: #333c57;
+  --slate: #566c86;
+  --silver: #94b0c2;
+  --white: #f4f4f4;
+  --tomato: #e43b44;
+  --tomato-light: #ff6f6f;
+  --gold: #ffcd75;
+  --lime: #a7f070;
+
+  --measure: 42rem;
+  --radius: 6px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--ink);
+  /* The same night sky the mascot works under in the app. */
+  background-image: radial-gradient(
+    ellipse 120% 80% at 50% 0%,
+    var(--navy) 0%,
+    var(--ink) 65%
+  );
+  background-attachment: fixed;
+  color: var(--white);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+/* ---- Type ---------------------------------------------------------------- */
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 2.75rem 0 0.75rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 1.75rem 0 0.4rem;
+  color: var(--white);
+}
+
+p,
+li {
+  color: var(--silver);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+a {
+  color: var(--tomato-light);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+ul {
+  padding-left: 1.25rem;
+  margin: 0 0 1rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85em;
+  background: var(--charcoal);
+  color: var(--white);
+  padding: 0.1em 0.4em;
+  border-radius: 3px;
+}
+
+.lede {
+  font-size: 1.15rem;
+  color: var(--white);
+}
+
+.muted {
+  color: var(--slate);
+  font-size: 0.9rem;
+}
+
+/* ---- Header -------------------------------------------------------------- */
+
+.masthead {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--charcoal);
+}
+
+.masthead img {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 16px;
+}
+
+.masthead .title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+.masthead .sub {
+  margin: 0.15rem 0 0;
+  color: var(--silver);
+  font-size: 0.95rem;
+}
+
+.masthead a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---- Hero (home only) ---------------------------------------------------- */
+
+.hero {
+  text-align: center;
+  padding: 1rem 0 2.5rem;
+}
+
+.hero img.icon {
+  width: 128px;
+  height: 128px;
+  border-radius: 28px;
+  margin-bottom: 1.25rem;
+}
+
+.shots {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+  margin: 2rem 0;
+}
+
+@media (min-width: 40rem) {
+  .shots {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.shots img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+  border: 1px solid var(--charcoal);
+}
+
+/* ---- Cards and callouts -------------------------------------------------- */
+
+.card {
+  background: rgba(51, 60, 87, 0.45);
+  border: 1px solid var(--charcoal);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  margin: 0 0 1rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p:last-child,
+.card ul:last-child {
+  margin-bottom: 0;
+}
+
+.callout {
+  border-left: 3px solid var(--tomato);
+  background: rgba(228, 59, 68, 0.09);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.9rem 1.1rem;
+  margin: 0 0 1.5rem;
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Buttons ------------------------------------------------------------- */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: 1px solid var(--slate);
+  color: var(--white);
+  background: transparent;
+}
+
+.btn:hover {
+  border-color: var(--silver);
+  color: var(--white);
+  background: rgba(148, 176, 194, 0.12);
+}
+
+.btn-primary {
+  background: var(--tomato);
+  border-color: var(--tomato);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--tomato-light);
+  border-color: var(--tomato-light);
+  color: var(--ink);
+}
+
+/* ---- Tables -------------------------------------------------------------- */
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0 0 1.5rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--charcoal);
+  color: var(--silver);
+  vertical-align: top;
+}
+
+th {
+  color: var(--white);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ---- Footer -------------------------------------------------------------- */
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--charcoal);
+  font-size: 0.9rem;
+  color: var(--slate);
+}
+
+footer a {
+  color: var(--silver);
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}

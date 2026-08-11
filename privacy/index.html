@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Pixel Pomodoro</title>
+<meta name="description" content="Pixel Pomodoro collects nothing. It makes no network connections, has no accounts, and stores your settings and history only on your own Mac.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <a href="../"><img src="../assets/icon.png" alt=""></a>
+    <div>
+      <p class="title"><a href="../">Pixel Pomodoro</a></p>
+      <p class="sub">Privacy policy</p>
+    </div>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: 11 August 2026</p>
+
+  <div class="callout">
+    <p><strong>Pixel Pomodoro collects nothing.</strong></p>
+    <p>That is the whole policy. Everything below only explains why it is true, so you
+    can check the claim rather than take it on faith.</p>
+  </div>
+
+  <h2>No data leaves your Mac</h2>
+  <p>The app makes no network connections of any kind. There is no analytics SDK, no
+  crash reporter, no telemetry, no advertising, no accounts, and no third-party
+  services. The app has no dependencies.</p>
+  <p>The source contains no networking API — no <code>URLSession</code>, no sockets — and
+  the App Store build is sandboxed <strong>without</strong> the network entitlement, so
+  macOS itself would block a connection even if one were somehow attempted.</p>
+
+  <h2>What is stored, and where</h2>
+  <p>Two things, both only on your own Mac, inside the app's sandbox container:</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>What</th><th>Where</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Count of completed focus sessions per day</td>
+          <td><code>stats.json</code> in the app's container</td>
+        </tr>
+        <tr>
+          <td>Your settings (durations, sounds, notifications)</td>
+          <td>macOS <code>UserDefaults</code>, in the same container</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>The history is a count per calendar day — how many Pomodoros you finished. It
+  records nothing about what you were working on, because the app never asks and has no
+  way to know.</p>
+  <p>Deleting the app removes its container and everything in it.
+  <strong>SETUP → RESET STATS</strong> clears the history from inside the app at any
+  time.</p>
+
+  <h2>Permissions</h2>
+  <p>The app asks for one optional permission: <strong>notifications</strong>, so it can
+  tell you when a session ends. Decline it and the timer works exactly the same, minus
+  the alerts. You can change your mind in System Settings → Notifications.</p>
+
+  <h2>Children</h2>
+  <p>The app collects no data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy ever changes, the updated version will be published on this page
+  with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy, or anything else, go to the
+  <a href="../support/">support page</a>.</p>
+
+  <footer>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../support/">Support</a>
+      <a href="./">Privacy</a>
+    </nav>
+    <p class="muted">Pixel Pomodoro is made by Heber Barba.</p>
+  </footer>
+
+</div>
+</body>
+</html>

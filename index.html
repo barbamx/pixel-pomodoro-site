@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Pomodoro — a focus timer for your Mac menu bar</title>
+<meta name="description" content="Pixel Pomodoro is a macOS menu bar Pomodoro timer styled as a 2D pixel game. No account, no network, no data collected.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:title" content="Pixel Pomodoro">
+<meta property="og:description" content="A focus timer that lives in your Mac menu bar, drawn entirely in pixel art.">
+<meta property="og:image" content="https://barbamx.github.io/pixel-pomodoro-site/assets/icon.png">
+<meta property="og:type" content="website">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <img class="icon" src="assets/icon.png" alt="The Pixel Pomodoro app icon: a pixel-art tomato on a night sky">
+    <h1>Pixel Pomodoro</h1>
+    <p class="lede">A focus timer that lives in your Mac menu bar, drawn entirely in pixel art.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="support/">Support</a>
+      <a class="btn" href="privacy/">Privacy policy</a>
+    </div>
+  </div>
+
+  <p>A tomato mascot sits in your menu bar next to the countdown — working while you
+  work, napping through your breaks, and jumping for joy when you finish a full cycle.
+  Click it and a panel opens that is drawn out of hand-authored pixel art: a bitmap
+  font, bevelled 8-bit panels, a segmented progress bar, and a little scene the mascot
+  lives in.</p>
+
+  <div class="shots">
+    <img src="assets/screen-timer.png" alt="The timer panel: a FOCUS header, the mascot in a night-time scene, a 25:00 countdown, a progress bar, and round pips.">
+    <img src="assets/screen-stats.png" alt="The stats panel: today's count, current streak and best streak, a fourteen week heatmap, and a total session count.">
+  </div>
+
+  <h2>How it works</h2>
+  <ul>
+    <li>25 minutes of focus, then a 5 minute break.</li>
+    <li>After four completed focus sessions, a 15 minute long break — then the round
+      counter resets.</li>
+    <li>Only the sessions you actually finish are counted. Skip or reset one and it is
+      discarded.</li>
+    <li>Breaks start themselves; the next focus session waits for you. Both are settings,
+      as is every duration.</li>
+  </ul>
+
+  <h2>Nothing leaves your Mac</h2>
+  <p>No account, no sign-in, and no network connection of any kind. There is no
+  networking code in the app, and it ships sandboxed without the network entitlement, so
+  macOS would block a connection even if there were. No analytics, no ads, no tracking.</p>
+  <p>Your settings and history stay in the app's own sandbox container and are removed
+  with it when you delete the app. The full detail is in the
+  <a href="privacy/">privacy policy</a>.</p>
+
+  <h2>Requirements</h2>
+  <p>macOS 14 or later. Apple silicon and Intel.</p>
+
+  <footer>
+    <nav>
+      <a href="./">Home</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+    <p class="muted">Pixel Pomodoro is made by Heber Barba.<br>
+    Pomodoro Technique® and Pomodoro® are registered trademarks of Francesco Cirillo.
+    This app is not affiliated with, associated with, or endorsed by Francesco Cirillo.</p>
+  </footer>
+
+</div>
+</body>
+</html>
