@@ -1,7 +1,7 @@
-# Pixel Pomodoro — website
+# Pixel Timer — website
 
-The public site for [Pixel Pomodoro](https://barbamx.github.io/pixel-pomodoro-site/), a
-macOS menu bar Pomodoro timer. Served by GitHub Pages from `main`.
+The public site for [Pixel Timer](https://barbamx.github.io/pixel-timer-site/), a
+macOS menu bar focus timer. Served by GitHub Pages from `main`.
 
 This repo holds **only the website**. The app's source lives in a separate private repo.
 
